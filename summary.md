@@ -1,128 +1,109 @@
-# Weekly summary — week of 2026-12-14
+# Weekly summary — week of 2026-12-21
 
 ## New postings found
 
-Two new entries added (tracker now 58 entries):
+Five new entries added (tracker now 63 entries):
 
-- **Ridge and Partners — Graduate Building Surveyor - Evolve**
-  (e-20261214-01). Track 1, not_started. Ridge's two-year "Evolve" graduate
-  development programme, explicitly for an Autumn 2027 start, closing 23
-  Dec 2026. Requires a 2:1 bachelor's in Building Surveying obtained in
-  2026 or 2027, OR a bachelor's in another subject plus a relevant
-  Master's — this fits Hafsa's profile well and doesn't require an
-  already-completed RICS-accredited Building Surveying degree. Strong
-  Track 1 fit on start-date and degree-route grounds. FLAGGED: several
-  near-identical Gradcracker postings for the same programme surfaced
-  under different job refs/offices this run (London, Leeds, Cambridge,
-  North East) — couldn't confirm which office(s) this exact ref covers.
-  This also corrects an earlier tracker note (on the existing deprioritised
-  Ridge entry e-20261012-04) that described Evolve as "Newcastle office
-  only" — it in fact runs across several offices.
-- **AECOM — Graduate Building Surveyor** (e-20261214-02). Track 1,
-  not_started. London (Hybrid), 2:1+, Building Surveying or
-  Construction/Project Management degree. Duties include listed building
-  and conservation area consents and condition surveys alongside general
-  building surveying — heritage-adjacent like the existing Capstone entry.
-  FLAGGED — UNCERTAIN START DATE: other current AECOM graduate listings
-  found this run are explicitly "2026 starts" (e.g. a Cardiff/Glasgow
-  Building Surveyor role) or "2027 starts" for a different discipline
-  (Construction Project Manager, London) — this specific Building Surveyor
-  ref's own start year and deadline weren't confirmed. Included per the
-  flag-don't-drop rule; worth a direct enquiry before ruling in or out.
+- **Rider Levett Bucknall — Graduate Assistant Building Surveyor - Bristol**
+  (e-20261221-01). Track 1, not_started. Bright Network ref `ashs`, URL
+  slug explicitly '2027' — likely Aug/Sept 2027 start, so Bristol's
+  non-commutable location isn't treated as a hard exclude. Deadline/salary
+  unconfirmed.
+- **Rider Levett Bucknall — Graduate Assistant Building Surveyor - Birmingham**
+  (e-20261221-02). Track 1, not_started. Same employer/role family, but
+  Bright Network ref `arli` slug says '2026' not '2027' — FLAGGED: could be
+  cycle-naming (apply 2026, start 2027) or a genuine earlier start; if the
+  latter, Birmingham's non-commutable location would also apply. Included
+  per flag-don't-drop pending a direct enquiry.
+- **Currie & Brown — Graduate Building Surveyor, London** (e-20261221-03).
+  Track 1, not_started. New employer not previously tracked. FLAGGED:
+  Bright Network ref `artj` slug says '2026' — same cycle-naming-vs-real-date
+  ambiguity as the Knight Frank e-20261102-01 entry. London location is a
+  strong fit regardless.
+- **Ridge and Partners — Graduate Building Surveyor - London (ref 89006)**
+  (e-20261221-04). Track 1, not_started. Distinct from both the existing
+  deprioritised Ridge London entry (ref 82525) and the separate "Evolve"
+  2027-cohort programme (e-20261214-01). No deadline or start date found —
+  FLAGGED as possibly a general/earlier-start route rather than Evolve;
+  worth clarifying directly given the otherwise strong London fit.
+- **Waverley Borough Council — Conservation Officer** (e-20261221-05).
+  Track 2, not_started. Godalming, Surrey (hybrid), deadline 9am 31 Dec
+  2026. "Historic building conservation officer" is one of the README's
+  own named Track 2 search terms, but this is statutory planning/heritage
+  casework (listed building consent, conservation areas) rather than
+  hands-on surveying, and Godalming is not London (no 2027-cohort-style
+  exemption exists for Track 2 location). FLAGGED on both the
+  hands-on-fabric-vs-policy-casework question and the location criterion;
+  included per flag-don't-drop given the strong subject-matter/title match
+  and the close deadline, rather than silently dropped.
 
 Found but **not added** (hard-excluded):
 
-- **Colliers — "London Graduate Building Surveyor (2026 intake)"**
-  (careers.colliers.com). Explicitly a 2026-intake cohort — excluded on
-  start-date incompatibility (would start well before Hafsa's Aug 2027
-  MSc finish).
-- **London Historic Buildings Trust — Senior Project Manager**
-  (CharityJob). Genuine building-restoration subject matter (oversees
-  HOLT-style heritage building projects) but a "Senior" leadership post on
-  a 12-month fixed-term contract — excluded on seniority grounds, same
-  pattern as the existing Heritage of London Trust "Head of Projects"
-  exclusion.
-- **St James's Church Piccadilly — Heritage Programme Manager**
-  (CharityJob). Programme/community-facing heritage role, not hands-on
-  historic-building-fabric work — excluded on the Track 2 building-focus
-  rule, same pattern as the existing Bevis Marks/HOLT Proud Places
-  exclusions.
-- **Churches Conservation Trust — Conservation Projects Manager /
-  unspecified remote role** (CharityJob). Closing date shown as 16 Oct
-  2026, already passed; role framing unclear (programme/capital-works
-  management) — excluded on both staleness and likely seniority grounds.
-- **Historic England — Senior Building Conservation Advisor** (via DWP
-  Find a Job mirror). "Senior" title implies 5+ years' experience, and the
-  provisional interview date (18 Mar 2026) has long passed — hard-excluded
-  on experience and staleness.
-- Re-surfaced but already assessed/excluded in last week's run (no new
-  action needed): London Diocesan Fund Casework & Building Strategy
-  Adviser, The Methodist Church Connexional Conservation Officer, Torbay
-  Council Senior Heritage Building Surveyor.
+- **Montagu Evans — Graduate Commercial Surveyor / Planning & Development
+  Surveyor, London 2027** (Bright Network refs `am3p`, `am5j`). Commercial/
+  planning surveying pathways, not building surveying — excluded as having
+  no building-surveying pathway, same reasoning as the existing Wates/WPS
+  QS exclusions.
 
 ## Deadline / status changes on existing entries
 
-- **Turner & Townsend (seed-1).** Reconfirmed still closed (13 Nov 2026
-  deadline passed), corroborated again via Gradcracker. No change.
-- **AtkinsRéalis — Building Surveying Graduate Scheme (seed-2).** The
-  tracked 3 Dec 2026 deadline remains passed; no extension, late-acceptance
-  window or new cohort found for this specific scheme this run (the firm's
-  wider 2027 graduate campaign continues to be referenced generically).
-  Status left as `researching` per the never-revert-status rule — still
-  worth a direct check on careers.atkinsrealis.com.
+- **Turner & Townsend (seed-1).** T&T's own current page now explicitly
+  states the 2027 cohort's applications are closed. No change.
+- **AtkinsRéalis — Building Surveying Graduate Scheme (seed-2).** No
+  evidence of late/rolling acceptance or a new cohort this run; 3 Dec 2026
+  deadline remains passed. Status left as `researching` per the
+  never-revert-status rule.
 - **CBRE — UK Graduate Programme (seed-3).** Still no Building-Surveying-
-  pathway-specific 2027 deadline found; CBRE's sibling 2027 schemes
-  (Commercial Real Estate, Property Management, Planning) continue to
-  surface with no Building Surveying equivalent alongside them. No change.
-- **Civil Service Fast Stream (seed-4).** 2027-intake window (8 Oct-5 Nov
-  2026) remains closed; no 2028-cycle dates published yet. Still
-  deprioritised, no change.
-- **Frankham — Assistant Building Surveyor (seed-5).** Reconfirmed still
-  open to candidates with an attained BSc in Building Surveying *or in
-  their last year of study*. No change to application status (`applied`).
-- **Eddisons — Graduate Building Surveyor 2027 (e-20260928-01).**
-  Reconfirmed still listed (Canary Wharf, Bright Network ref akul); still
-  no deadline found. No change.
-- **Stace — Graduate Building Surveyor 2027 Scheme (e-20261123-01).**
-  Reconfirmed still no deadline found for ref 256753. No change.
+  pathway-specific 2027 deadline published. No change.
+- **Ridge "Evolve" (e-20261214-01).** Confirmed via Gradcracker ref 88302
+  that the **Birmingham** office carries the same 23 Dec 2026 deadline,
+  Autumn 2027 start, £26,000–£32,000, 2:1 required. Still couldn't confirm
+  whether London is covered by this same deadline — the new London entry
+  found this run (e-20261221-04, ref 89006) looks like a separate,
+  non-Evolve route rather than a London Evolve match. **Deadline now only
+  2 days away** — most urgent item in the tracker this week if of interest.
+- **AECOM Graduate Building Surveyor (e-20261214-02).** Start year for this
+  specific ref (88408) still not confirmed. Found a distinct AECOM sibling
+  explicitly dated Cardiff/Glasgow/Southampton "(2026 starts)" and a Dublin
+  role "(Immediate and Autumn 2027 starts)" — strengthens rather than
+  resolves the existing flag.
+- **Stace (e-20261123-01).** Still no deadline found for ref 256753. New
+  detail: the scheme welcomes non-cognate degrees via an RICS conversion
+  route, and sibling Stace listings (London/Exeter/Bristol) show a Sept
+  2027 start and £29,000–£33,000 band — reinforces this as a likely
+  2027-cohort match.
+- **Eddisons — Graduate Building Surveyor 2027 (e-20260928-01).** Still no
+  deadline found. No change.
 - All other entries unchanged this run — not specifically re-checked
-  (weekly cadence stays light; see priority flags below for what's worth a
-  direct look).
+  (weekly cadence stays light).
 
 ## Excluded this run
 
-See "Found but not added" above — Colliers (start date), London Historic
-Buildings Trust and St James's Piccadilly (seniority / building-focus
-rule), Churches Conservation Trust (stale/seniority), Historic England
-(experience/staleness).
+See "Found but not added" above — Montagu Evans (no building-surveying
+pathway).
 
 ## Source notes / parsing issues
 
-- **RICS Recruit (ricsrecruit.com) again did not surface in search results
-  directly** — persistent, multi-week limitation; all RICS-Recruit-style
-  detail this run came via other job-board mirrors (TargetJobs, Bright
-  Network, CV-Library, Construction Jobs) instead.
-- **CultureJobs.co.uk again returned no indexed results** — consistent
-  with prior runs.
-- Gradcracker's general "heritage building conservation" search surfaced
-  no dedicated heritage-conservation-titled graduate listings distinct from
-  general building-surveying roles with heritage exposure (AECOM, Ridge) —
-  consistent with heritage-specific entry-level roles being rare and found
-  instead via CharityJob/direct employer searches in prior runs.
-- A Buttress (architecture practice) "Historic Building Surveyor" hiring
-  post was found but dated November 2025 — over a year old, treated as
-  stale and not added.
-- No direct WebFetch attempts made this run (all detail sourced via
-  WebSearch result summaries, consistent with persistent network egress
-  blocks on these sources in prior runs).
+- **RICS Recruit (ricsrecruit.com)** again returned zero direct results —
+  persistent, multi-week limitation; all RICS-Recruit-style detail this run
+  came via mirrors (Bright Network, TargetJobs, CV-Library).
+- **CultureJobs.co.uk** again returned zero indexed results — consistent
+  with prior runs; search surfaces only other boards instead.
+- **WebFetch direct access blocked** (network-policy block) for
+  gradcracker.com, targetjobs.co.uk, brightnetwork.co.uk, eddisons.com —
+  consistent with prior weeks; all data for these sources came from
+  WebSearch result snippets only, not confirmed page loads.
+- Civil Service Fast Stream: no 2028-cycle dates published yet.
+- Frankham: current-vacancies page still shows the Assistant Building
+  Surveyor role open (tagged "NEW"), consistent with the existing tracked
+  entry.
 - No other page-structure changes noticed on any source this run.
 
 ## Dashboard
 
-To be regenerated from this run's `tracker.json` (58 entries, 2 new) and
-republished by the orchestrating session immediately after this file is
-committed — see `tracker.json`'s `dashboard_url` field for the live link,
-which will be reused if present.
+Republished from this run's `tracker.json` (63 entries, 5 new) — see
+`tracker.json`'s `dashboard_url` field for the live link, reused rather
+than minting a new one.
 
 ## Fit rules
 
@@ -130,19 +111,23 @@ No changes to fit rules this run (last updated 2026-08-08, see README.md).
 
 ## Priority flags for this week
 
-1. **Ridge and Partners "Evolve" Graduate Building Surveyor
-   (e-20261214-01)** — strong new fit, but deadline is 23 Dec 2026, only
-   9 days away. Worth a direct enquiry on ridge.co.uk soon to confirm
-   office location and degree-route eligibility before the deadline.
-2. **AtkinsRéalis (seed-2)** — deadline (3 Dec 2026) remains passed with
+1. **Ridge "Evolve" (e-20261214-01)** — Birmingham deadline confirmed as
+   23 Dec 2026, only 2 days away. Worth an urgent direct enquiry on
+   ridge.co.uk if of interest, including whether London is covered.
+2. **Waverley BC Conservation Officer (e-20261221-05)** — new, deadline
+   9am 31 Dec 2026 (~10 days away). Worth weighing the hands-on-vs-policy
+   and location caveats before deciding whether to pursue.
+3. **AtkinsRéalis (seed-2)** — deadline (3 Dec 2026) remains passed with
    no extension found; worth a direct check on careers.atkinsrealis.com
    for late/rolling acceptance.
-3. **AECOM Graduate Building Surveyor (e-20261214-02)** — worth a direct
-   enquiry to confirm whether this is a 2027-start cohort (like AECOM's
-   Construction PM sibling role) rather than an earlier 2026 one.
-4. No other entries carry a newly-confirmed imminent deadline this week —
+4. **AECOM Graduate Building Surveyor (e-20261214-02)** — still worth a
+   direct enquiry to confirm the start year before ruling in or out.
+5. The three new '2026'-slug-ambiguous listings (Rider Levett Bucknall
+   Birmingham, Currie & Brown London, Ridge London ref 89006) would all
+   benefit from a direct enquiry to resolve start-date compatibility.
+6. No other entries carry a newly-confirmed imminent deadline this week —
    the tracker's other open/live items (Frankham seed-5 applied; Brandon
    James, Carriera, HD Surveyors, Latymer Search, Eddisons, Capstone, Pick
    Everard x2, Stonewest, 1st Select, CBRE Heritage, Stace, Carrington
-   West) remain rolling/undated — a direct enquiry on any of interest is
-   the main next action.
+   West, Rider Levett Bucknall Bristol) remain rolling/undated — a direct
+   enquiry on any of interest is the main next action.
